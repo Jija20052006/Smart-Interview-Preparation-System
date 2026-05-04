@@ -1,0 +1,26 @@
+# Compiled files
+*.class
+
+# Output folders
+out/
+bin/
+build/
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Libraries (optional)
+# Uncomment ONLY if you don't want to upload jars
+# lib/*.jar
